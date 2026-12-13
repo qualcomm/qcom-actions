@@ -6,7 +6,7 @@ Common actions and workflows for Qualcomm repositories.
 
 ### Qualcomm Preflight Checks
 
-`qcom-preflight-checks` calls a [reusable-workflow](https://github.com/qualcomm/qcom-reusable-workflows/blob/main/.github/workflows/qcom-preflight-checks-reusable-workflow.yml) that runs a series of preflight checks on your proposed contribution. The checks include:
+`qcom-preflight-checks` calls a [reusable workflow](https://github.com/qualcomm/qcom-reusable-workflows/blob/main/.github/workflows/reusable-qcom-preflight-checks-orchestrator.yml) that runs a series of preflight checks on your proposed contribution. The checks include:
 
 | Action/Workflow  | Description  | POC |
 | ------------- | ------------- |------------- |
@@ -15,6 +15,7 @@ Common actions and workflows for Qualcomm repositories.
 | [qualcomm/commit-emails-check-action](https://github.com/qualcomm/commit-emails-check-action) | GitHub action for checking email addresses in PR/Push commits | @quic-nasserg |
 | [qualcomm/copyright-license-checker-action](https://github.com/qualcomm/copyright-license-checker-action) | GitHub action for copyright and license issues in PR/Push commits | @targoy-qti |
 | [actions/dependency-review-action](https://github.com/actions/dependency-review-action) | Detects vulnerable dependencies and invalid licenses in PRs | @igibek |
+| [omni-line/omni-audit](https://github.com/omni-line/omni-audit) | Checks public repositories for dependency confusion, typosquats, known malicious packages, and unsafe package-manager settings | Not specified |
 | [qualcomm/commit-msg-check-action](https://github.com/qualcomm/commit-msg-check-action) | GitHub action for validating commit message format and content (optional, requires user to opt-in) | @ynancher |
 
 Each check can be individually disabled when not applicable to your project, however in general they should not be disabled. Create an [Issue](https://github.com/qualcomm/qcom-actions/issues) if you run into any issues.
