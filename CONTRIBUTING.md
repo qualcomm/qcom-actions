@@ -1,4 +1,4 @@
-# Contributing to <qcom-actions>
+# Contributing to qcom-actions
 
 Hi there!
 We’re thrilled that you’d like to contribute to this project.
@@ -11,10 +11,10 @@ In general, contributors should develop on branches based off of `main` and pull
 ## Submitting a pull request
 
 1. Please read our [code of conduct](CODE-OF-CONDUCT.md) and [license](LICENSE.txt).
-1. [Fork](https://github.com/qualcomm/<qcom-actions>/fork) and clone the repository.
+1. [Fork](https://github.com/qualcomm/qcom-actions/fork) and clone your fork.
 
     ```bash
-    git clone https://github.com/<username>/<qcom-actions>.git
+    git clone https://github.com/<username>/qcom-actions.git
     ``` 
 
 1. Create a new branch based on `main`:
@@ -26,7 +26,7 @@ In general, contributors should develop on branches based off of `main` and pull
 1. Create an upstream `remote` to make it easier to keep your branches up-to-date:
 
     ```bash
-    git remote add upstream https://github.com/qualcomm/<qcom-actions>.git
+    git remote add upstream https://github.com/qualcomm/qcom-actions.git
     ```
 
 1. Make your changes, add tests, and make sure the tests still pass.
@@ -50,6 +50,6 @@ In general, contributors should develop on branches based off of `main` and pull
 
     The `-u` is shorthand for `--set-upstream`. This will set up the tracking reference so subsequent runs of `git push` or `git pull` can omit the remote and branch.
 
-1. [Submit a pull request](https://github.com/qualcomm/<qcom-actions>/pulls) from your branch to `main`.
+1. [Submit a pull request](https://github.com/qualcomm/qcom-actions/pulls) from your branch to `main`.
 1. Pat yourself on the back and wait for your pull request to be reviewed.
 
